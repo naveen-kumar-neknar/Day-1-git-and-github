@@ -10,7 +10,14 @@ function addTask() {
     const taskList = document.getElementById("taskList");
 
     const li = document.createElement("li");
-    li.textContent = taskText;
+
+    const taskName = document.createElement("span");
+    taskName.textContent = taskText;
+
+    // Mark task as completed
+    taskName.onclick = function () {
+        taskName.classList.toggle("completed");
+    };
 
     const deleteButton = document.createElement("button");
     deleteButton.textContent = "Delete";
@@ -20,6 +27,7 @@ function addTask() {
         li.remove();
     };
 
+    li.appendChild(taskName);
     li.appendChild(deleteButton);
     taskList.appendChild(li);
 
