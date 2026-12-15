@@ -1,19 +1,16 @@
-# Day 01 - Git and GitHub Collaboration
+# WinSigma Learning Path
 
-## Trainee Details
+Backend Engineering Training Repository
 
-- Name: Neknar Naveen Kumar
-- Date: 14-12-2026
-- Training: Backend Engineering
-- Branch: day-1
-- Status: In Progress
+## Training Progress
 
-## Training Objectives
+| Day | Topic | Status |
+|---|---|---|
+| [Day-01](Day-01/) | Git and GitHub | Completed |
+| Day-02 | Java Backend Development | In Progress |
 
-- Understand Git local and remote repositories.
-- Understand staging and commits.
-- Learn branching strategies.
-- Understand merging and merge conflicts.
-- Learn Pull Request lifecycle.
-- Understand `.gitignore`.
-- Understand merge vs rebase.
+## Repository Structure
+
+- `Day-01/` - Completed Git and GitHub training tasks, To-Do application and report.
+- `README.md` - Training overview.
+- `.gitignore` - Git ignore configuration.
