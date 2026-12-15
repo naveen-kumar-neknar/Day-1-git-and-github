@@ -64,3 +64,8 @@ li {
 .delete-btn {
     background: #dc2626;
 }
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+}
